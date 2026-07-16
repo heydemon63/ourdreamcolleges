@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moonlit-gumption-9c59ea.netlify.app/sitemap.xml
